@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employer Registration - HireFlow</title>
+<style>
+body {font-family: Arial; background:#f2f5f9; margin:0;}
+header {background:#2563eb; color:white; text-align:center; padding:15px 0;}
+nav a {color:white; text-decoration:none; margin:0 10px;}
+form {
+  max-width: 600px; margin: 30px auto; background:white; padding:25px;
+  border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+label {display:block; margin-top:15px; font-weight:bold;}
+input, textarea {
+  width:100%; padding:10px; border:1px solid #ccc; border-radius:6px;
+  margin-top:6px;
+}
+button {
+  margin-top:20px; padding:10px 16px; background:#2563eb; color:white;
+  border:none; border-radius:6px; cursor:pointer;
+}
+button:hover {background:#1d4ed8;}
+</style>
+</head>
+<body>
+<header>
+  <h2>Employer Registration</h2>
+  <nav>
+    <a href="index.html">Home</a> | 
+    <a href="candidate-register.html">Candidate</a> |
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<form>
+  <label>Company Name:</label>
+  <input type="text" placeholder="Organization Name" required>
+
+  <label>Contact Person:</label>
+  <input type="text" placeholder="Person Name" required>
+
+  <label>Email:</label>
+  <input type="email" placeholder="hr@company.com" required>
+
+  <label>Phone:</label>
+  <input type="tel" placeholder="0123456789" required>
+
+  <label>Website:</label>
+  <input type="url" placeholder="https://">
+
+  <label>Password:</label>
+  <input type="password" placeholder="Create password" required>
+
+  <label>Company Description:</label>
+  <textarea rows="4" placeholder="Write about your organization..."></textarea>
+
+  <button type="submit">Register</button>
+</form>
+
+</body>
+</html>

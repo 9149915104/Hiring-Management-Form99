@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - HireFlow</title>
+<style>
+body {font-family: Arial; background:#f2f5f9; margin:0;}
+header {background:#2563eb; color:white; text-align:center; padding:15px 0;}
+nav a {color:white; text-decoration:none; margin:0 10px;}
+main {
+  max-width: 800px; margin: 30px auto; background:white; padding:25px;
+  border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+section {margin-bottom: 20px;}
+.stats {
+  display: flex; justify-content: space-around; margin-top: 20px;
+}
+.stat {
+  background:#e0e7ff; padding:15px 25px; border-radius:8px;
+  text-align:center;
+}
+button {
+  background:#2563eb; color:white; border:none;
+  padding:10px 15px; border-radius:6px; cursor:pointer;
+  margin:5px;
+}
+button:hover {background:#1d4ed8;}
+</style>
+</head>
+<body>
+<header>
+  <h2>Dashboard</h2>
+  <nav>
+    <a href="index.html">Home</a> | 
+    <a href="candidate-register.html">Candidate</a> | 
+    <a href="employer-register.html">Employer</a>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h3>Welcome, User!</h3>
+    <p>Here’s your activity summary.</p>
+  </section>
+
+  <div class="stats">
+    <div class="stat">
+      <h4>Applications</h4>
+      <p>3</p>
+    </div>
+    <div class="stat">
+      <h4>Jobs Posted</h4>
+      <p>2</p>
+    </div>
+    <div class="stat">
+      <h4>Messages</h4>
+      <p>0</p>
+    </div>
+  </div>
+
+  <section>
+    <h3>Recent Applications</h3>
+    <ul>
+      <li>Frontend Developer – Faraz Rafiq</li>
+      <li>UI Designer – Altaf Hussain</li>
+      <li>Intern – Arsalan Rashid</li>
+    </ul>
+  </section>
+
+  <button>Edit Profile</button>
+  <button>Upload Resume</button>
+</main>
+
+</body>
+</html>
